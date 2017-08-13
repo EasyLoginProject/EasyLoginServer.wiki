@@ -13,6 +13,8 @@ Planned scopes are:
 * Authentication Informations;
 * App Centric Informations;
 
+In a more generic way, accounts are never deleted. The software does not allow this action in most admin UI. From management point of view, removing accounts does not make sense and lead the organization to a lack of traceability. The recommended scenario is to disable accounts.
+
 ## Generic Account Informations
 
 Generic account informations contain all basic informations related to the identity from a computer point of view.
@@ -26,6 +28,10 @@ Generic account informations contain all basic informations related to the ident
 | Principal Name     | String        | In a form of an e-mail, address, should be use as the common login name for most services. Domain name used should be dedicated to the IT services and be different from the e-mail domain (like user@corp.example.com) |
 | Numeric Unique ID  | Integer       | An incremental numeric ID starting from 1789 here for system who need id. Modern software should not use this kind of ID |
 | Globally Unique ID | String        | An UUID used as globally unique ID that should be used by every software nowadays to uniquely identify an identity |
+| Creation Date      | Date          | Date of initial account creation |
+| Modification Date  | Date          | Date of last account change |
+| Deactivation Date  | Date          | After this date, accounts are inaccessible. Deactivated account has this field set to January First, 1970 |
+
 
 ## Corporate Directory Informations
 ## Human Resources Informations
