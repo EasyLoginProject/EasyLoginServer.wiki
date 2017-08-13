@@ -63,6 +63,15 @@ This scope contain all informations related to the user outside the company, ded
 | Country            | String        | Home address, Country name |
 | SSN                | String        | Social Security number |
 | Birth date         | String        | Birth date if available |
+| Principal Phone    | String        | Principal personal phone number |
+| Secondary Phone    | String        | Secondary personal phone number |
 
 ## Authentication Informations
+
+Authentication informations contain all informations needed to challenge the user to prove who he or she claim to be.
+
+That could be a hash, a PBFDK string, a public certificate, a pre computed DIGEST hash and challenge.
+
 ## App Centric Informations
+
+App centric informations are organized by bundle ID, root object must be a dict, everything under is free form JSON compatible.
