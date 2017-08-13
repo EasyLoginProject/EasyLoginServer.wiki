@@ -8,7 +8,7 @@ For each user identity, informations are organized by scope. A scope is always l
 
 Planned scopes are:
 * Generic Account Informations;
-* Corporate Directory Informations;
+* Organization Directory Informations;
 * Human Resources Informations;
 * Authentication Informations;
 * App Centric Informations;
@@ -33,7 +33,36 @@ Generic account informations contain all basic informations related to the ident
 | Deactivation Date  | Date          | After this date, accounts are inaccessible. Deactivated account has this field set to January First, 1970 |
 
 
-## Corporate Directory Informations
+## Organization Directory Informations
+
+This scope contain all informations related to the internal directory for the organization using EasyLogin. In term of personal data protection, this scope does not contain anything personal. It's only organization related informations and should not be under any kind of regulation in most countries.
+
+|    Information     |      Nature     |     Usage     |
+| ------------------ | --------------- | ------------- |
+| e-mail             | String          | Main e-mail address that should be used everywhere |
+| e-mail aliases     | Array of String | Other organization's related e-mail address that could identify this user |
+| Address            | String          | Office address, free form without city, postal code and country |
+| Postal Code        | String          | Office address, Postal Code, ZIP Code, or anything close to |
+| City               | String          | Office address, City names (with state if needed) |
+| Country            | String          | Office address, Country name |
+| Phone              | String          | Direct line, with extension if needed (like +33123456789,100), should be the only public phone field for company using correct phone service provider |
+| Mobile Phone       | String          | Mobile phone number |
+| Internal Phone     | String          | Internal only phone number (like 100) |
+
 ## Human Resources Informations
+
+This scope contain all informations related to the user outside the company, dedicated to HR usage. In term of personal data protection, this scope contain only personal and sensitive informations. In most countries, this scope will be protected by local laws.
+
+|    Information     |     Nature    |     Usage     |
+| ------------------ | ------------- | ------------- |
+| Full Name          | String        | Full string containing the complete user identity according to the country usage (like all names in right orders, birth name and maiden name, etc.) |
+| Common Name        | String        | Common but formal user designation according to the country usage (like First name LAST NAME) |
+| Address            | String        | Home address, free form without city, postal code and country |
+| Postal Code        | String        | Home address, Postal Code, ZIP Code, or anything close to |
+| City               | String        | Home address, City name (with state if needed) |
+| Country            | String        | Home address, Country name |
+| SSN                | String        | Social Security number |
+| Birth date         | String        | Birth date if available |
+
 ## Authentication Informations
 ## App Centric Informations
