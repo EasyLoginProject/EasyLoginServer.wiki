@@ -23,6 +23,7 @@ Generic account informations contain all basic informations related to the ident
 | ------------------ | ------------- | ------------- |
 | Given Name         | String        | First name or equivalent  |
 | Surname            | String        | Last name or equivalent  |
+| Photo              | URL to PNG    | Official user picture |
 | Display Name       | String        | Name to show in most display field (system UI, mail sender's description, etc.)  |
 | Short Name         | String        | A really short name for quick access and home folder (like a trichar or generated identifier). Must be unique  |
 | Principal Name     | String        | In a form of an e-mail, address, should be use as the common login name for most services. Domain name used should be dedicated to the IT services and be different from the e-mail domain (like user@corp.example.com) |
@@ -62,7 +63,7 @@ This scope contain all informations related to the user outside the company, ded
 | City               | String        | Home address, City name (with state if needed) |
 | Country            | String        | Home address, Country name |
 | SSN                | String        | Social Security number |
-| Birth date         | String        | Birth date if available |
+| Birth date         | Date          | Birth date if available |
 | Principal Phone    | String        | Principal personal phone number |
 | Secondary Phone    | String        | Secondary personal phone number |
 
